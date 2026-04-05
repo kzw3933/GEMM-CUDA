@@ -1,0 +1,13 @@
+[project]
+name = "gemm-cuda"
+version = "0.1.0"
+description = "CUDA GEMM optimization practice project with PyTorch-based validation"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.3",
+    "torch>=2.11.0",
+]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu128"

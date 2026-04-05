@@ -1,0 +1,22 @@
+{
+  "files.associations": {
+    "*.cu": "cuda-cpp",
+    "*.cuh": "cuda-cpp"
+  },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}",
+    "${workspaceFolder}/src",
+    "/usr/local/cuda/include",
+    "/usr/local/cuda/targets/x86_64-linux/include"
+  ],
+  "C_Cpp.default.compilerPath": "/usr/bin/g++",
+  "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+  "C_Cpp.default.defines": [
+    "__CUDACC__"
+  ],
+  "terminal.integrated.env.linux": {
+    "CUDA_HOME": "/usr/local/cuda",
+    "CUDACXX": "/usr/local/cuda/bin/nvcc",
+    "PATH": "/usr/local/cuda/bin:${env:PATH}"
+  }
+}
